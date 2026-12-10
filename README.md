@@ -72,9 +72,51 @@ Noon is a Dubai-headquartered e-commerce marketplace and digital ecosystem launc
 
 Everything profiled for Noon is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/noon/](https://apis.io/providers/noon/)** — or go straight to one of the APIs or properties below.
 
+### APIs (10)
+
+- [Noon Analytics API](https://apis.io/apis/noon/noon-analytics-api/) — The analytics API from Noon, for analytics.
+- [Noon Article API](https://apis.io/apis/noon/noon-article-api/) — The article API from Noon, for article.
+- [Noon Category API](https://apis.io/apis/noon/noon-category-api/) — The category API from Noon, for category.
+- [Noon Category Group API](https://apis.io/apis/noon/noon-category-group-api/) — The category-group API from Noon, for category-group.
+- [Noon Faq API](https://apis.io/apis/noon/noon-faq-api/) — The faq API from Noon, for faq.
+- [Noon Feedback API](https://apis.io/apis/noon/noon-feedback-api/) — The feedback API from Noon, for feedback.
+- [Noon Journey API](https://apis.io/apis/noon/noon-journey-api/) — The journey API from Noon, for journey.
+- [Noon Search API](https://apis.io/apis/noon/noon-search-api/) — The search API from Noon, for search.
+- [Noon System API](https://apis.io/apis/noon/noon-system-api/) — The system API from Noon, for system.
+- [Noon Ticket API](https://apis.io/apis/noon/noon-ticket-api/) — The ticket API from Noon, for ticket.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Noon Agentic Access](https://apis.io/agentic-access/noon/noon-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateFeedback](https://apis.io/schemas/noon/noon-create-feedback/)
+- [ListArticles](https://apis.io/schemas/noon/noon-list-articles/)
+- [ListCategories](https://apis.io/schemas/noon/noon-list-categories/)
+- [ListTickets](https://apis.io/schemas/noon/noon-list-tickets/)
+- [LogEvent](https://apis.io/schemas/noon/noon-log-event/)
+- [LogQuickSearch](https://apis.io/schemas/noon/noon-log-quick-search/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Noon Context](https://apis.io/jsonld/noon/noon-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Noon API Rules](https://apis.io/rules/noon/noon-rules/)
 
 #### Security (1)
 
@@ -90,7 +132,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 2.7** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 1.9** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -124,8 +166,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.4** — Payments
+**Regulatory alignment 0.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/noon/](https://apis.io/providers/noon/).
 
