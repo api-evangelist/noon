@@ -95,13 +95,17 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Noon Agentic Access](https://apis.io/agentic-access/noon/noon-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
 - [CreateFeedback](https://apis.io/schemas/noon/noon-create-feedback/)
+- [GetFAQSection](https://apis.io/schemas/noon/noon-get-faqsection/)
 - [ListArticles](https://apis.io/schemas/noon/noon-list-articles/)
 - [ListCategories](https://apis.io/schemas/noon/noon-list-categories/)
+- [ListCategoryGroups](https://apis.io/schemas/noon/noon-list-category-groups/)
+- [ListFAQSections](https://apis.io/schemas/noon/noon-list-faqsections/)
+- [ListJourneyStages](https://apis.io/schemas/noon/noon-list-journey-stages/)
 - [ListTickets](https://apis.io/schemas/noon/noon-list-tickets/)
 - [LogEvent](https://apis.io/schemas/noon/noon-log-event/)
 - [LogQuickSearch](https://apis.io/schemas/noon/noon-log-quick-search/)
